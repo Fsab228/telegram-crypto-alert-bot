@@ -1,0 +1,2 @@
+"""Crypto Alert Bot package."""
+
